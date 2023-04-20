@@ -1,4 +1,6 @@
-Welcome to the KKMoon-FY6900 wiki!
+#Welcome to the KKMoon-FY6900 wiki!
+
+
 1 Launch program
 
 2 Ensure that COM PORT is below 9, if not force COM PORT to be below 9 via device manager (please, search online how to do it, if unsure)
