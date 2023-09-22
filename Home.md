@@ -20,4 +20,7 @@ There is a known bug when frequency is set to 100MHz the field show as 0Hz, but 
 For questions / sugestions / bugs use this project GitHub channel
 
 Please if like it leave a star
-And of generous give a donation to: http://paypal.me/rjcamatos
+
+And, if you are a generous one give a donation to:
+
+http://paypal.me/rjcamatos
